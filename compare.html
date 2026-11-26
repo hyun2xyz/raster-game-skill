@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Image Comparison · Raster Game</title>
+  <link rel="stylesheet" href="src/style.css">
+  <script defer src="assets/survey-robot.js"></script>
+  <script defer src="src/renderers.js"></script>
+  <script defer src="src/compare.js"></script>
+</head>
+<body>
+  <header class="site-header shell">
+    <a class="wordmark" href="index.html">Raster Game</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Game</a>
+      <a href="compare.html" aria-current="page">Image comparison</a>
+    </nav>
+  </header>
+  <main class="shell comparison-page">
+    <div class="page-heading comparison-heading">
+      <h1>One image, three renderers</h1>
+      <div class="actions">
+        <input id="image-file" type="file" accept="image/*" hidden>
+        <button id="open-image" class="secondary" type="button">Open image</button>
+        <button id="export" class="primary" type="button" disabled>Download PNG</button>
+      </div>
+    </div>
+    <p id="image-status" class="subtle" role="status">Loading sample image…</p>
+    <section class="comparison-grid" aria-label="Original and render results">
+      <figure>
+        <figcaption><strong>Source</strong><span>RGB input</span></figcaption>
+        <canvas id="source" width="864" height="576" aria-label="Unfiltered source image"></canvas>
+      </figure>
+      <figure>
+        <figcaption><strong>Dither</strong><span>2 inks · 8 × 8 Bayer</span></figcaption>
+        <canvas id="dither" width="864" height="576" aria-label="Two-ink ordered dithering"></canvas>
+      </figure>
+      <figure>
+        <figcaption><strong>Pixel</strong><span>144 × 96 grid · 22 colors</span></figcaption>
+        <canvas id="pixel" width="864" height="576" aria-label="Limited-palette pixel art"></canvas>
+      </figure>
+      <figure>
+        <figcaption><strong>Clay ASCII</strong><span>216 × 96 cells · raised glyphs</span></figcaption>
+        <canvas id="ascii" width="864" height="576" aria-label="Dense, shaded ASCII glyphs"></canvas>
+      </figure>
+    </section>
+    <figure class="detail">
+      <figcaption>
+        <span><strong>ASCII detail</strong><span> · 5× crop</span></span>
+        <button id="ascii-text" class="secondary" type="button" disabled>Download ASCII text</button>
+      </figcaption>
+      <canvas id="detail" width="720" height="420" aria-label="Enlarged detail of the ASCII glyph relief"></canvas>
+    </figure>
+    <noscript>Enable JavaScript to compare images.</noscript>
+  </main>
+</body>
+</html>

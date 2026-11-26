@@ -1,0 +1,107 @@
+:root {
+  color-scheme: dark;
+  --page: #101817;
+  --surface: #182321;
+  --text: #f3ecd9;
+  --muted: #adbcad;
+  --line: #43524b;
+  --accent: #e7ce99;
+  font: 16px/1.5 system-ui, sans-serif;
+  color: var(--text);
+  background: var(--page);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button { font: inherit; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+
+.shell { width: min(100% - 3rem, 69rem); margin-inline: auto; }
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  min-height: 4.25rem;
+  border-bottom: 1px solid var(--line);
+}
+.site-header a { text-decoration: none; }
+.wordmark { font-weight: 720; letter-spacing: -0.035em; }
+.site-header nav { display: flex; align-items: center; gap: clamp(0.75rem, 3vw, 1.75rem); }
+.site-header nav a { color: var(--muted); font-size: 0.875rem; padding-block: 0.75rem; }
+.site-header nav a:is(:hover, [aria-current]) { color: var(--accent); }
+
+main { padding-block: clamp(1.55rem, 4vw, 3.25rem) 2.5rem; }
+.game-page { max-width: 54rem; }
+.page-heading { display: flex; align-items: end; gap: 1rem; justify-content: space-between; flex-wrap: wrap; margin-bottom: 1.25rem; }
+h1 { margin: 0; font: 400 clamp(2.35rem, 6vw, 4.1rem)/1.02 Georgia, serif; letter-spacing: -0.045em; text-wrap: balance; }
+button {
+  min-height: 2.75rem;
+  border: 1px solid var(--line);
+  border-radius: 0.45rem;
+  background: var(--surface);
+  color: var(--text);
+  padding: 0.5rem 0.8rem;
+  cursor: pointer;
+}
+button:hover:not(:disabled) { border-color: var(--accent); }
+button:disabled { opacity: 0.48; cursor: default; }
+kbd { margin-inline-start: 0.25rem; font: 0.7rem ui-monospace, monospace; opacity: 0.75; }
+.mode-picker { display: flex; gap: 0.4rem; margin-bottom: 0.6rem; }
+.mode-picker button { flex: 1; }
+.mode-picker button[aria-pressed="true"], .primary {
+  background: var(--accent);
+  color: #241c13;
+  border-color: var(--accent);
+  font-weight: 670;
+}
+canvas { display: block; width: 100%; height: auto; background: var(--surface); image-rendering: pixelated; }
+.field-frame { border: 1px solid var(--line); border-radius: 0.55rem; overflow: hidden; }
+.field-frame canvas { aspect-ratio: 3 / 2; }
+.field-status, .game-controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem 0.85rem;
+  padding: 0.72rem 1rem;
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+.field-status { border-top: 1px solid var(--line); background: var(--surface); }
+.field-status p, .game-controls p { margin: 0; }
+.tally { display: flex; gap: 0.5rem; align-items: baseline; white-space: nowrap; }
+.tally strong { color: var(--accent); font: 650 1rem ui-monospace, monospace; }
+.game-controls { padding-inline: 0; }
+.direction-pad { display: flex; gap: 0.35rem; }
+.direction-pad button { width: 2.75rem; padding: 0.4rem; touch-action: none; user-select: none; }
+
+.comparison-heading { align-items: center; margin-bottom: 0.65rem; }
+.actions { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+.subtle { margin: 0 0 1.3rem; color: var(--muted); font-size: 0.9rem; overflow-wrap: anywhere; }
+.comparison-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+figure { margin: 0; }
+figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.1rem 0.65rem;
+  margin-bottom: 0.38rem;
+}
+figcaption span { color: var(--muted); font-size: 0.76rem; }
+figcaption strong { color: var(--text); font-size: 1rem; }
+.comparison-grid canvas, .detail canvas { border: 1px solid var(--line); }
+.detail { max-width: 45rem; margin-top: 1.4rem; }
+.detail figcaption { align-items: center; }
+.detail button { font-size: 0.82rem; }
+
+@media (max-width: 620px) {
+  .shell { width: calc(100% - 1.5rem); }
+  .comparison-grid { grid-template-columns: 1fr; gap: 1rem; }
+  .page-heading { gap: 0.7rem; }
+  .mode-picker button { font-size: 0.9rem; padding-inline: 0.45rem; }
+  .field-status { padding-inline: 0.65rem; }
+}

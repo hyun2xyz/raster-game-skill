@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Night Survey · Raster Game</title>
+  <link rel="stylesheet" href="src/style.css">
+  <script defer src="src/renderers.js"></script>
+  <script defer src="src/game.js"></script>
+</head>
+<body>
+  <header class="site-header shell">
+    <a class="wordmark" href="index.html">Raster Game</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Game</a>
+      <a href="compare.html">Image comparison</a>
+    </nav>
+  </header>
+  <main class="shell game-page">
+    <div class="page-heading">
+      <h1>Night Survey</h1>
+      <button id="reset" class="secondary" type="button">Restart <kbd>R</kbd></button>
+    </div>
+    <div class="mode-picker" role="group" aria-label="Renderer">
+      <button type="button" data-mode="dither" aria-pressed="false">Dither <kbd>1</kbd></button>
+      <button type="button" data-mode="pixel" aria-pressed="false">Pixel <kbd>2</kbd></button>
+      <button type="button" data-mode="ascii" aria-pressed="true">Clay ASCII <kbd>3</kbd></button>
+    </div>
+    <section class="field-frame" aria-label="Survey field">
+      <canvas id="field" width="864" height="576" aria-label="Top-down field with a rover, six cores, rocks, and a landing pad">Night Survey requires a browser with Canvas support.</canvas>
+      <div class="field-status">
+        <p id="status" role="status">Collect six cores and return to the landing pad.</p>
+        <p class="tally"><span>Cores</span> <strong id="core-count">0 / 6</strong></p>
+      </div>
+    </section>
+    <div class="game-controls">
+      <p>Move with <strong>arrow keys</strong> or <strong>WASD</strong>.</p>
+      <div class="direction-pad" role="group" aria-label="Move rover">
+        <button type="button" data-direction="arrowleft" aria-label="Move left">←</button>
+        <button type="button" data-direction="arrowup" aria-label="Move up">↑</button>
+        <button type="button" data-direction="arrowdown" aria-label="Move down">↓</button>
+        <button type="button" data-direction="arrowright" aria-label="Move right">→</button>
+      </div>
+    </div>
+    <noscript>Enable JavaScript to play Night Survey.</noscript>
+  </main>
+</body>
+</html>
