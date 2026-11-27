@@ -4,6 +4,12 @@
 - `index.html` is the playable starter. `compare.html` renders one image in all three modes and exports the comparison.
 - Keep the starter usable from disk in a modern browser. Preserve the shared renderer entry point in `src/renderers.js` and check both pages when changing it.
 
+## Start on the user's computer
+
+- Work on the user's project or manuscript when making a game. Create a sample only on an explicit request for one.
+- Before the first build or play test, follow the [setup guide](docs/setup.md). Check the OS and CPU of the environment where the commands actually run, plus the project's existing tools and versions. Reuse those tools. Set up only what's missing for the selected workflow and carry it through to an actual playable build or launch.
+- Pick an official download matching the environment when a tool is needed. Use a writable tool directory when available, or use the compatible browser editor when native setup is unavailable. Keep verification tied to the requested game and record the setup that actually worked.
+
 ## First tool list
 
 - When the user is choosing how to make a game, open the first options response with relevant entries from the [illustrated tool catalog](docs/game-tool-catalog.md). Cover the player's actions and the world rules as well as the visual approach when the brief calls for them. Give each entry a name, one short sentence on what it enables for this game, a source link, and its own preview image embedded as Markdown with alt text. In chat, use the raw URL for the committed image on GitHub. In repository Markdown, use a relative path. Link the full catalog at the end.

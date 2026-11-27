@@ -4,29 +4,24 @@ Build a lightweight game with open-source tools. The [illustrated game tool cata
 
 ![The same survey robot rendered as RGB, Bayer dither, pixel art, and clay ASCII](samples/renderer-comparison.png)
 
-## Start from the Git URL
+## Start on your computer
+
+Get the repository as a ZIP or clone it with Git. [Download ZIP](https://github.com/hyun2xyz/raster-game-skill/archive/refs/heads/main.zip)
 
 ```sh
 git clone https://github.com/hyun2xyz/raster-game-skill.git
 cd raster-game-skill
 ```
 
-Open the cloned folder in Codex or Claude Code. In a terminal, start `codex` or `claude` from the repository root, then use one of these entry points.
+Open the repository folder in Codex or Claude Code and invoke `$raster-game` or `/raster-game` with your project or manuscript. The agent checks your environment and prepares the tools your game needs. [Windows, macOS and Linux setup](docs/setup.md)
 
-| Agent | Invoke |
-| --- | --- |
-| Codex | `$raster-game Turn Night Survey into a game where the rover lights signal beacons. Keep the three render modes.` |
-| Claude Code | `/raster-game Turn Night Survey into a game where the rover lights signal beacons. Keep the three render modes.` |
-
-Both clients use project-local skill files. The playable starter works in a modern desktop or mobile browser. Open `index.html` directly from the cloned folder. Canvas and the bundled files handle the rendering offline.
+Open `index.html` directly in a modern desktop or mobile browser to run the included Canvas starter offline.
 
 ## Make a Twine story
 
 Use `$raster-game` in Codex or `/raster-game` in Claude Code. If you already have written scenes, paste or attach them and say “Turn this manuscript into a playable Twine story.” The first import can include every scene you wrote.
 
-To start from scratch or continue the imported story, describe one scene in your own words. For example, “Next, the station keeper checks the ticket. Let my character wait if they have none.” The [Twine scene workflow](docs/twine-workflow.md) covers the import and the play test for each new scene.
-
-The [playable example](samples/twine/README.md) shows an imported three-scene manuscript and the same story after one plain-language request.
+To start a new story or continue the imported one, describe one scene in your own words. The [Twine scene workflow](docs/twine-workflow.md) covers the import and the play test for each new scene.
 
 ## Play Night Survey
 
