@@ -26,6 +26,8 @@ Use `$raster-game` in Codex or `/raster-game` in Claude Code. If you already hav
 
 To start from scratch or continue the imported story, describe one scene in your own words. For example, “Next, the station keeper checks the ticket. Let my character wait if they have none.” The [Twine scene workflow](docs/twine-workflow.md) covers the import and the play test for each new scene.
 
+The [playable example](samples/twine/README.md) shows an imported three-scene manuscript and the same story after one plain-language request.
+
 ## Play Night Survey
 
 Collect six cores and return to the marked landing pad. Use arrow keys, WASD, or the on-screen direction buttons. Switch among Dither, Pixel, and Clay ASCII with `1`, `2`, and `3`, or the renderer buttons. Press `R` to restart.
