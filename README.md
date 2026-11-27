@@ -22,7 +22,9 @@ Both clients use project-local skill files. The playable starter works in a mode
 
 ## Make a Twine story
 
-Start with `$raster-game Build the first playable scene of my Twine story` in Codex or the same prompt after `/raster-game` in Claude Code. Share the place, character, or choice you want to explore first. The [Twine scene workflow](docs/twine-workflow.md) takes one scene through writing, choices, and a browser play test before the story grows.
+Use `$raster-game` in Codex or `/raster-game` in Claude Code. If you already have written scenes, paste or attach them and say “Turn this manuscript into a playable Twine story.” The first import can include every scene you wrote.
+
+To start from scratch or continue the imported story, describe one scene in your own words. For example, “Next, the station keeper checks the ticket. Let my character wait if they have none.” The [Twine scene workflow](docs/twine-workflow.md) covers the import and the play test for each new scene.
 
 ## Play Night Survey
 

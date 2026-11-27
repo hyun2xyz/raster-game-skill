@@ -12,6 +12,7 @@
 
 ## Twine scene pacing
 
-- Default to one new scene per request. Make two in one turn only when the user explicitly asks for two. An initial request for three or more scenes, including a whole story of that size, starts with one completed scene shown to the user. Only make three or more in a later turn if the user explicitly repeats the request for that same batch in a separate message. A general request to continue advances one scene.
-- Complete each scene's writing, available choices, immediate effects, and play test before starting the next, even in a user-approved batch. Count scenes as story events. Multiple passages can belong to one scene, and distinct events in one passage count separately.
+- On the first import of an existing manuscript, implement all the scene text the user already wrote in one pass. Preserve the prose, scene order, and authored branches, and play-test the imported story. Outlines, notes, and requests to expand the manuscript follow the new-scene rules.
+- For new writing, take a plain-language direction and default to one new scene per request. Make two in one turn only when the user explicitly asks for two. The first request for three or more new scenes, including a whole story of that size, starts with one completed scene shown to the user. Only write three or more in a later turn if the user explicitly repeats the request for that same batch in a separate message. A general request to continue advances one scene.
+- Complete each new scene's writing, available choices, immediate effects, and play test before starting the next, even in a user-approved batch. Count scenes as story events. Multiple passages can belong to one scene, and distinct events in one passage count separately.
 - End the playable story at a finished stopping point and share the new scene in context so the author can shape what happens next. Follow the [Twine scene workflow](docs/twine-workflow.md) for source, play tests, and handoff.

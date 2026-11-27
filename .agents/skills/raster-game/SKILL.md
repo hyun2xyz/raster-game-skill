@@ -1,6 +1,6 @@
 ---
 name: raster-game
-description: Build lightweight games with open-source map generators and game rules, make Twine stories scene by scene, or use Bayer dither, pixel art, and Clay ASCII renderers.
+description: Build lightweight games with open-source rules and map tools, import Twine manuscripts and continue scene by scene, or use Bayer dither, pixel art, and Clay ASCII renderers.
 ---
 
 # Raster Game
@@ -9,7 +9,7 @@ Read the repository [AGENTS.md](../../../AGENTS.md) for the first-response image
 
 - **Tool selection.** Start with the [illustrated catalog](../../../docs/game-tool-catalog.md) when the user asks for options. Use the previews and hardware notes to match the intended actions, world rules, and visuals to a small stack.
 - **Game rules and worlds.** Read the [game rule workflow](../../../docs/game-rules.md) for player actions, seeded maps, collision, sight, and simulation. Prove a small level with one complete loop before adding more content.
-- **Twine.** Follow the [scene workflow](../../../docs/twine-workflow.md) and finish and play-test each scene before starting the next. Prepare a still in the chosen raster mode as a local asset when the scene needs a picture.
+- **Twine.** When starting from an existing manuscript, import all supplied scene text together. Take later scene directions in plain language and finish and play-test each new scene before starting the next. Follow the [scene workflow](../../../docs/twine-workflow.md) for import, branching, and pacing. Prepare a still in the chosen raster mode as a local asset when needed.
 - **Raster games and comparisons.** Follow the workflow below for the playable Canvas starter or for a renderer comparison.
 
 ## Canvas and the raster renderers
