@@ -1,8 +1,8 @@
 ---
 name: raster-game
-description: Build or adapt games with ordered dithering, limited-palette pixel art, or dense ASCII that looks like raised clay. Use for playable prototypes, in-game raster effects, and same-image comparisons of these three renderers.
+description: Build lightweight games with open-source map generators and game rules, make Twine stories scene by scene, or use Bayer dither, pixel art, and Clay ASCII renderers.
 ---
 
 # Raster Game
 
-Read `.agents/skills/raster-game/SKILL.md` from the repository root and follow its workflow. Apply the user's current game brief to the starter or to the existing game they specify.
+Read the shared [raster-game skill](../../../.agents/skills/raster-game/SKILL.md) and [AGENTS.md](../../../AGENTS.md). Use the illustrated tool list for the first options response and apply the scene pacing rules when making a Twine story.

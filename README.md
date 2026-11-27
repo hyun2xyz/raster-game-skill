@@ -1,6 +1,6 @@
 # Raster Game Skill
 
-A portable starter for building games with ordered dithering, limited-palette pixel art, and dense, clay-like ASCII. One Canvas renderer serves a playable game and an image comparison lab.
+Build a lightweight game with open-source tools. The [illustrated game tool catalog](docs/game-tool-catalog.md) covers Twine, procedural worlds, movement and collision, retro first-person engines, and our Bayer dither, pixel art, and Clay ASCII renderers.
 
 ![The same survey robot rendered as RGB, Bayer dither, pixel art, and clay ASCII](samples/renderer-comparison.png)
 
@@ -20,6 +20,10 @@ Open the cloned folder in Codex or Claude Code. In a terminal, start `codex` or 
 
 Both clients use project-local skill files. The playable starter works in a modern desktop or mobile browser. Open `index.html` directly from the cloned folder. Canvas and the bundled files handle the rendering offline.
 
+## Make a Twine story
+
+Start with `$raster-game Build the first playable scene of my Twine story` in Codex or the same prompt after `/raster-game` in Claude Code. Share the place, character, or choice you want to explore first. The [Twine scene workflow](docs/twine-workflow.md) takes one scene through writing, choices, and a browser play test before the story grows.
+
 ## Play Night Survey
 
 Collect six cores and return to the marked landing pad. Use arrow keys, WASD, or the on-screen direction buttons. Switch among Dither, Pixel, and Clay ASCII with `1`, `2`, and `3`, or the renderer buttons. Press `R` to restart.
@@ -35,6 +39,8 @@ Open `compare.html`, then choose **Open image** to render a local file. All thre
 The example uses one [generated survey robot photo](assets/survey-robot.jpg). Its [source prompt](assets/source-prompt.md) is included.
 
 ## Make a game
+
+Start with one playable loop. The [game rule workflow](docs/game-rules.md) shows how to test actions, routes, and state before growing the world.
 
 Change the world and objectives in `src/game.js`. For a separate project, take `src/renderers.js` and feed it your existing game frame. See the [renderer recipes](docs/renderer-recipes.md) for the API and controls for palette, grid size, and ASCII relief.
 

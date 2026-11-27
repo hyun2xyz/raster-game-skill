@@ -1,9 +1,18 @@
 ---
 name: raster-game
-description: Build or adapt games with ordered dithering, limited-palette pixel art, or dense ASCII that looks like raised clay. Use for playable prototypes, in-game raster effects, and same-image comparisons of these three renderers.
+description: Build lightweight games with open-source map generators and game rules, make Twine stories scene by scene, or use Bayer dither, pixel art, and Clay ASCII renderers.
 ---
 
 # Raster Game
+
+Read the repository [AGENTS.md](../../../AGENTS.md) for the first-response image format and the Twine scene limit.
+
+- **Tool selection.** Start with the [illustrated catalog](../../../docs/game-tool-catalog.md) when the user asks for options. Use the previews and hardware notes to match the intended actions, world rules, and visuals to a small stack.
+- **Game rules and worlds.** Read the [game rule workflow](../../../docs/game-rules.md) for player actions, seeded maps, collision, sight, and simulation. Prove a small level with one complete loop before adding more content.
+- **Twine.** Follow the [scene workflow](../../../docs/twine-workflow.md) and finish and play-test each scene before starting the next. Prepare a still in the chosen raster mode as a local asset when the scene needs a picture.
+- **Raster games and comparisons.** Follow the workflow below for the playable Canvas starter or for a renderer comparison.
+
+## Canvas and the raster renderers
 
 1. Identify the game loop, the camera view and the readable silhouette of the player, interactive objects, and obstacles. For an existing game, keep its engine and gameplay conventions. For a new browser prototype, start with `index.html` and `src/game.js`.
 2. Draw the game world into a shared frame. Apply the selected renderer to that frame and draw HUD text, menus, and accessible controls separately. Keep movement, collision, interactions, and progress in game coordinates. Preserve them when switching modes mid-game.
