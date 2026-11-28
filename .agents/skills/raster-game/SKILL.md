@@ -1,12 +1,13 @@
 ---
 name: raster-game
-description: Set up lightweight game tools for the current computer, build the user's game, import and extend Twine stories, or use Bayer dither, pixel art, and Clay ASCII renderers.
+description: Introduce raster-game-skill from its GitHub link, set up lightweight games, make Twine stories, or use Bayer dither, pixel art, and Clay ASCII renderers.
 ---
 
 # Raster Game
 
-Read the repository [AGENTS.md](../../../AGENTS.md) for the first-response image format and the Twine scene limit.
+Read the repository [AGENTS.md](../../../AGENTS.md) for the first reply and Twine scene rules.
 
+- **Git link.** If the user starts from this repository's link, give the [Twine and open-source graphics overview](../../../README.md#what-you-can-make) in the first reply, using the [first-link instructions](../../../AGENTS.md#first-git-link).
 - **Setup.** Follow the [setup guide](../../../docs/setup.md) on the first run in each environment. Check the user's project and tools, complete the required setup, and verify the actual game. Make a sample on explicit request.
 - **Tool selection.** Start with the [illustrated catalog](../../../docs/game-tool-catalog.md) when the user asks for options. Use the previews and hardware notes to match the intended actions, world rules, and visuals to a small stack.
 - **Game rules and worlds.** Read the [game rule workflow](../../../docs/game-rules.md) for player actions, seeded maps, collision, sight, and simulation. Prove a small level with one complete loop before adding more content.
