@@ -1,6 +1,6 @@
 # 환경에 맞춰 게임 제작 시작하기
 
-사용자가 준 프로젝트나 원고부터 연다. 제작 요청에는 해당 프로젝트를 진행하고, 예제 제작은 사용자가 따로 요청했을 때 한다. 에이전트가 아래 순서로 환경을 확인하고 필요한 설치와 첫 실행까지 맡는다.
+사용자가 준 프로젝트나 원고부터 연다. 프로젝트 없이 처음 Twine을 시험할 때는 준비된 다섯 장면을 별도 이야기로 열어 본다. 에이전트가 아래 순서로 환경을 확인하고 필요한 설치와 첫 실행까지 맡는다.
 
 ## 현재 컴퓨터 확인하기
 
@@ -45,6 +45,8 @@ Twine 2.12.1 공식 데스크톱 릴리스는 Windows x64, Intel과 Apple Silico
 1. 기존 이야기가 있는 경우 편집 원본과 스토리 포맷 버전을 확인한다. 편집기의 **Library → Import**로 `.twee` 또는 기존 Twine HTML을 가져온다. 같은 이름의 이야기를 가져오기 전에 기존 파일을 내보내 보관한다.
 2. **Build → Publish to File**로 사용자 프로젝트의 플레이용 HTML을 저장한다. **Export as Twee**로 편집 원본을 파일로 보관한다. 브라우저 편집기를 쓰더라도 원본과 HTML을 작업 폴더에 남긴다.
 3. 저장한 HTML을 실제로 열어서 시작 장면과 이번에 추가·수정한 경로를 플레이한다. [Twine 가져오기](https://twinery.org/reference/en/story-library/creating.html) · [HTML 내보내기](https://twinery.org/reference/en/publishing/publishing.html)
+
+첫 실행을 시험하는 경우, **Library → Import**로 `00-live-test.twee`를 가져와 이야기 지도에서 `#001`부터 `#005`까지 다섯 장면을 확인한다. 이미 가져온 테스트 이야기는 라이브러리에서 그대로 연다. 현재 컴퓨터의 Twine 편집 화면을 조작할 수 있으면 열린 창에서 자연어 수정을 적용하고, 파일로 작업하는 환경에서는 같은 번호로 편집 원본과 HTML을 갱신한다. Jev를 함께 쓸 때만 Python과 TypeSafe 계정 설정이 필요하다. [첫 실행 파일](../samples/twine/00-live-test.twee) · [실시간 편집 설정](twine-live.md)
 
 ## Tweego로 빌드
 
